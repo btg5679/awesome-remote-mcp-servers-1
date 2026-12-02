@@ -5473,6 +5473,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StarProof](https://starproof.bigfloppy.net) `https://starproof.bigfloppy.net/mcp`
   [![StarProof MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof)
   🔓 - Scores whether a GitHub repo's stars are real: zero forks, hype topics, velocity and more, with evidence.
+- [Siftivo Books](https://siftivo.com/developers) `https://api.siftivo.com/mcp`
+  [![Siftivo Books MCP connector](https://glama.ai/mcp/connectors/com.siftivo/siftivo/badges/score.svg)](https://glama.ai/mcp/connectors/com.siftivo/siftivo)
+  🔓 - Find books by title or mood, series in order and picks; a linked reader adds shelves, taste, reviews and journal.
 - [Simplescraper](https://simplescraper.io) `https://mcp.simplescraper.io/mcp`
   🔐 - Scrape websites and run saved extraction recipes.
 - [Singapore Proxy](https://singaporemobileproxy.com/client/mcp) `https://mcp.singaporemobileproxy.com/mcp`
